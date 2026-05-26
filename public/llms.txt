@@ -1,0 +1,15 @@
+# Recycle Solar
+
+> B2B marketplace for buying and selling second-life (decommissioned) solar panels. Every listing has an AI-generated condition report, escrow-protected payments, and integrated pallet freight.
+
+Recycle Solar connects sellers of decommissioned solar panels (decommissioners, EPCs, asset owners) with buyers (off-grid installers, secondary-market integrators, refurbishers). Listings include brand, model, wattage, manufacture year, quantity, location, and an AI condition grade (A/B/C) derived from seller photos. Payments are held in escrow until the buyer confirms delivery.
+
+## Pages
+
+- [Home](/): Overview of the marketplace, featured inventory, and how the circular protocol works.
+- [Verified Panel Listing](/browse): Searchable marketplace of all active listings, filterable by brand and condition grade.
+- [Sell panels](/sell): Seller flow to list panels and generate an AI condition report and fair price range.
+
+## Optional
+
+- [Example listing](/listings/example): Individual listing pages show panel specs, AI condition report, freight estimate, and seller info.

@@ -1,0 +1,1 @@
+CREATE POLICY "panel photos public insert" ON storage.objects FOR INSERT TO public WITH CHECK (bucket_id = 'panel-photos');
